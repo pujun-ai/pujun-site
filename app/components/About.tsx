@@ -14,7 +14,7 @@ export default function About() {
       <div className="about-grid">
         <div className="about-text">
           <h2 className="section-title">
-            Builder.<br /><em>Nerd.</em><br />Photographer.
+            Photographer.<br /><em>Nerd.</em><br />Traveler.
           </h2>
           <p>
             I grew up with my mom, sister and dad. They taught me to slow down and
@@ -22,40 +22,24 @@ export default function About() {
             That stuck with me.
           </p>
           <p>
-            Math got me when I was a kid and never really let go. I competed for India at the{' '}
-            International Mathematical Olympiad, something that sounds more impressive
-            than it felt at the time. I was mostly just a nervous kid who liked numbers. I came home with
-            a Gold Medal in Mathematics and a Silver in Informatics. What those
-            competitions actually taught me was how to sit with a problem and not panic.
+            I love cities. The way they smell in the morning, the way they look at night,
+            the way every neighborhood has its own rhythm. New Delhi is where I&apos;m from.
+            San Francisco is where I landed. Both feel like home in completely different ways.
           </p>
           <p>
-            I studied Computer Science and AI at Georgia Tech, then did a Master&apos;s
-            at Stanford. I worked on ML research while I was there, mostly the
-            unglamorous stuff like making research reproducible. Some of that work was later acquired by
-            Microsoft and became part of the foundation that OpenAI was built on. I got
-            lucky that some of it turned out to matter.
+            When I&apos;m not at my desk, I&apos;m usually wandering some neighborhood with a camera.
+            I shoot on a Fujifilm X-T6, mostly in black and white. Photography slows me down
+            in a good way — you notice things you&apos;d otherwise walk right past.
           </p>
           <p>
-            From there I joined Facebook, early on the team that built Stories. I wrote
-            ML ranking systems, the code that decides what content surfaces and when. It ran at large
-            scale. I learned a lot, mostly about what breaks when you&apos;re not looking and how much
-            of engineering is just damage control.
+            I ride my bike whenever I can. The Golden Gate loop, the Marin Headlands, wherever
+            the road goes. There&apos;s something about covering ground on a bike that makes a city
+            make sense in a way a car never does.
           </p>
           <p>
-            In 2023 I left to start Kintsugi AI with my co-founder. We build software
-            that handles sales tax compliance for internet businesses automatically. It&apos;s not a
-            glamorous problem, but it&apos;s a real one. A lot of founders find out too late that they
-            owe significant back taxes across dozens of states. We&apos;re trying to make that not
-            happen.
-          </p>
-          <p>
-            Looking back, I&apos;ve been in a lot of places at the right time. The honest version is that
-            luck played a big role. I just tried to take it seriously when it showed up.
-          </p>
-          <p>
-            When I&apos;m not working, I&apos;m usually wandering some neighborhood with a camera,
-            riding my bike across the Golden Gate, cooking something that takes too long, or going down
-            a rabbit hole on mechanical keyboards and fountain pens.
+            I cook things that take too long, drink coffee I&apos;ve thought too hard about, and
+            go down rabbit holes on mechanical keyboards and fountain pens. These are not
+            productive hobbies. That&apos;s the point.
           </p>
           <p>
             Still figuring most of it out, honestly.
@@ -67,32 +51,11 @@ export default function About() {
             <span className="fact-value">San Francisco, CA</span>
           </div>
           <div className="fact-row">
-            <span className="fact-label">Undergrad</span>
-            <span className="fact-value">Georgia Tech, Computer Engineering</span>
+            <span className="fact-label">From</span>
+            <span className="fact-value">New Delhi, India</span>
           </div>
           <div className="fact-row">
-            <span className="fact-label">Minors</span>
-            <span className="fact-value">CS · Mathematics · Art History · Music Theory</span>
-          </div>
-          <div className="fact-row">
-            <span className="fact-label">Graduate</span>
-            <span className="fact-value">Stanford MS CS (AI)</span>
-          </div>
-          <div className="fact-row">
-            <span className="fact-label">Also</span>
-            <span className="fact-value">Harvard Business School (left early) · MIT Lecturer</span>
-          </div>
-
-          <div className="fact-row">
-            <span className="fact-label">Previously</span>
-            <span className="fact-value">ML Engineer, Meta</span>
-          </div>
-          <div className="fact-row">
-            <span className="fact-label">Company</span>
-            <span className="fact-value">Kintsugi AI (CEO)</span>
-          </div>
-          <div className="fact-row">
-            <span className="fact-label">Unwind</span>
+            <span className="fact-label">Hobbies</span>
             <span className="fact-value">
               Photography<br />
               Road cycling<br />
