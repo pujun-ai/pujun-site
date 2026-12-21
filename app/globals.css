@@ -960,6 +960,86 @@ footer {
   line-height: 1.3;
 }
 
+/* ─── DELHI ─────────────────────────────────────────────────────────────── */
+.delhi-section {
+  background: var(--indigo);
+  position: relative;
+  overflow: hidden;
+}
+
+.delhi-section .section-label { color: var(--amber-light); }
+.delhi-section .section-label::after { background: var(--amber-border); }
+
+.delhi-title {
+  color: var(--canvas);
+  margin-bottom: 16px;
+}
+
+.delhi-intro {
+  color: rgba(235, 227, 213, 0.6);
+  font-size: 17px;
+  max-width: 540px;
+  margin-bottom: 56px;
+  line-height: 1.65;
+}
+
+.delhi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.delhi-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--amber-border);
+  border-radius: 2px;
+  padding: 28px 32px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.delhi-card:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: var(--amber-dim);
+}
+
+.delhi-card-tag {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--peacock);
+  margin-bottom: 10px;
+}
+
+.delhi-card-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 400;
+  color: var(--canvas);
+  margin-bottom: 4px;
+  line-height: 1.1;
+}
+
+.delhi-card-full {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  color: rgba(235, 227, 213, 0.35);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.delhi-card-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: rgba(235, 227, 213, 0.6);
+}
+
+.delhi-section > .peacock-accent,
+.delhi-section .peacock-corner { color: var(--amber-light); }
+
+.delhi-section .feather-bg { opacity: 0.06; }
+
 /* ─── HINDI LABEL ACCENT ────────────────────────────────────────────────── */
 .section-label-jp {
   font-family: var(--font-noto-jp), serif;
@@ -1010,6 +1090,24 @@ footer {
   width: 44px;
   color: var(--peacock);
   opacity: 0.11;
+}
+
+/* Delhi — scattered accents */
+.delhi-section > .peacock-accent {
+  color: var(--amber-light);
+  opacity: 0.09;
+}
+
+.pa-delhi-tr {
+  top: 60px;
+  right: 48px;
+  width: 50px;
+}
+
+.pa-delhi-bl {
+  bottom: 40px;
+  left: 36px;
+  width: 44px;
 }
 
 /* Experience — bottom-left, mirrored */
@@ -1160,9 +1258,12 @@ footer .peacock-accent {
 
   footer { padding: 28px 24px; flex-direction: column; gap: 8px; text-align: center; }
 
+  .delhi-grid { grid-template-columns: 1fr; }
+
   /* Peacock watermarks — scaled down on mobile */
   .about-section .feather-bg    { width: 180px; right: 0; bottom: 0; }
   .now-section .feather-bg      { width: 120px; left: 0;  bottom: 0; }
+  .delhi-section .feather-bg    { width: 140px; right: 0; bottom: 0; }
   .experience-section .feather-bg { width: 160px; right: 0; top: auto; bottom: 20px; transform: rotate(5deg); }
   .photos-section .feather-bg   { width: 140px; left: -10px;  bottom: -15px; }
   footer .feather-bg            { width: 70px; }

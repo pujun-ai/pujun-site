@@ -14,48 +14,38 @@ export default function About() {
       <div className="about-grid">
         <div className="about-text">
           <h2 className="section-title">
-            Builder.<br /><em>Nerd.</em><br />Photographer.
+            Curious.<br /><em>Creative.</em><br />Wanderer.
           </h2>
           <p>
-            I grew up with my mom, sister and dad. They taught me to slow down and
-            actually pay attention. To ask questions. To care about the things most people gloss over.
-            That stuck with me.
+            I grew up between India and San Francisco — two cities that couldn&apos;t be more different,
+            and I love them both for exactly that reason. New Delhi taught me noise, color, and how
+            to find beauty in chaos. San Francisco taught me to slow down and look up.
           </p>
           <p>
-            Math got me when I was a kid and never really let go. I competed for India at the{' '}
-            International Mathematical Olympiad, something that sounds more impressive
-            than it felt at the time. I was mostly just a nervous kid who liked numbers. I came home with
-            a Gold Medal in Mathematics and a Silver in Informatics. What those
-            competitions actually taught me was how to sit with a problem and not panic.
+            Music is probably the thing I care most about. I&apos;ve been obsessed with Nina Jirachi and
+            Marion lately — there&apos;s a softness in their sound that feels honest in a way a lot of music
+            doesn&apos;t. I listen on repeat until the songs lose meaning, and then somehow they come back.
           </p>
           <p>
-            I studied Computer Science and AI at Georgia Tech, then did a Master&apos;s
-            at Stanford. I worked on ML research while I was there, mostly the
-            unglamorous stuff like making research reproducible. Some of that work was later acquired by
-            Microsoft and became part of the foundation that OpenAI was built on. I got
-            lucky that some of it turned out to matter.
+            Cycling is how I think. The Golden Gate loop, the Marin Headlands, any road that gets
+            long and quiet — that&apos;s where I work things out. I&apos;m not fast. I&apos;m just out there.
           </p>
           <p>
-            From there I joined Facebook, early on the team that built Stories. I wrote
-            ML ranking systems, the code that decides what content surfaces and when. It ran at large
-            scale. I learned a lot, mostly about what breaks when you&apos;re not looking and how much
-            of engineering is just damage control.
+            I spent a summer at Oxford studying music history, architecture, and the natural world.
+            Walking through buildings that were already old when Shakespeare was alive changed how I
+            see cities. I started noticing things I&apos;d been walking past my whole life — the angle of
+            a doorframe, the way stone absorbs light differently at noon and dusk, how a garden is
+            always a statement about control. Oxford gave me a vocabulary for things I already felt.
           </p>
           <p>
-            In 2023 I left to start Kintsugi AI with my co-founder. We build software
-            that handles sales tax compliance for internet businesses automatically. It&apos;s not a
-            glamorous problem, but it&apos;s a real one. A lot of founders find out too late that they
-            owe significant back taxes across dozens of states. We&apos;re trying to make that not
-            happen.
+            Photography is the other way I pay attention. I carry a camera everywhere. I&apos;m interested
+            in the everyday — the light at the end of an alley, a stranger&apos;s expression, the way a
+            city smells before it rains. The best photos I&apos;ve taken were accidents.
           </p>
           <p>
-            Looking back, I&apos;ve been in a lot of places at the right time. The honest version is that
-            luck played a big role. I just tried to take it seriously when it showed up.
-          </p>
-          <p>
-            When I&apos;m not working, I&apos;m usually wandering some neighborhood with a camera,
-            riding my bike across the Golden Gate, cooking something that takes too long, or going down
-            a rabbit hole on mechanical keyboards and fountain pens.
+            I also play a lot of video games. Not competitively — just for the worlds. Some of my
+            favorite storytelling I&apos;ve ever encountered has been in games. It&apos;s a medium that gets
+            underestimated by people who haven&apos;t really spent time with it.
           </p>
           <p>
             Still figuring most of it out, honestly.
@@ -67,39 +57,28 @@ export default function About() {
             <span className="fact-value">San Francisco, CA</span>
           </div>
           <div className="fact-row">
-            <span className="fact-label">Undergrad</span>
-            <span className="fact-value">Georgia Tech, Computer Engineering</span>
-          </div>
-          <div className="fact-row">
-            <span className="fact-label">Minors</span>
-            <span className="fact-value">CS · Mathematics · Art History · Music Theory</span>
-          </div>
-          <div className="fact-row">
-            <span className="fact-label">Graduate</span>
-            <span className="fact-value">Stanford MS CS (AI)</span>
-          </div>
-          <div className="fact-row">
-            <span className="fact-label">Also</span>
-            <span className="fact-value">Harvard Business School (left early) · MIT Lecturer</span>
-          </div>
-
-          <div className="fact-row">
-            <span className="fact-label">Previously</span>
-            <span className="fact-value">ML Engineer, Meta</span>
-          </div>
-          <div className="fact-row">
-            <span className="fact-label">Company</span>
-            <span className="fact-value">Kintsugi AI (CEO)</span>
-          </div>
-          <div className="fact-row">
-            <span className="fact-label">Unwind</span>
+            <span className="fact-label">Interests</span>
             <span className="fact-value">
+              Cycling<br />
+              Music<br />
+              Art History<br />
+              Architecture
+            </span>
+          </div>
+          <div className="fact-row">
+            <span className="fact-label">Hobbies</span>
+            <span className="fact-value">
+              Biking<br />
               Photography<br />
-              Road cycling<br />
-              Cooking<br />
-              Making Coffee<br />
-              Collecting Pens<br />
-              Building Keyboards
+              Video Games<br />
+              Music
+            </span>
+          </div>
+          <div className="fact-row">
+            <span className="fact-label">Favorite Artists</span>
+            <span className="fact-value">
+              Nina Jirachi<br />
+              Marion
             </span>
           </div>
           <div className="fact-row">
@@ -108,15 +87,6 @@ export default function About() {
               Ratatouille<br />
               Inception<br />
               The Holiday
-            </span>
-          </div>
-          <div className="fact-row">
-            <span className="fact-label">Favorite Music</span>
-            <span className="fact-value">
-              Vampire Weekend<br />
-              Backstreet Boys<br />
-              Michael Jackson<br />
-              Khalid
             </span>
           </div>
           <div className="fact-row">
