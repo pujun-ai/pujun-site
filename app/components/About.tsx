@@ -31,11 +31,13 @@ export default function About() {
             long and quiet — that&apos;s where I work things out. I&apos;m not fast. I&apos;m just out there.
           </p>
           <p>
-            I spent a summer at Oxford studying music history, architecture, and the natural world.
-            Walking through buildings that were already old when Shakespeare was alive changed how I
-            see cities. I started noticing things I&apos;d been walking past my whole life — the angle of
-            a doorframe, the way stone absorbs light differently at noon and dusk, how a garden is
-            always a statement about control. Oxford gave me a vocabulary for things I already felt.
+            I spent a summer at Oxford on the Georgia Tech program, studying art history —
+            painting, sculpture, and architecture from the 17th century through the present — and
+            music history from Bach and Handel all the way through Brahms and Debussy. Walking
+            through buildings that were already old when Shakespeare was alive changed how I see
+            cities. I started noticing the angle of a doorframe, the way stone absorbs light
+            differently at noon and dusk, how a garden is always a statement about control.
+            Oxford gave me a vocabulary for things I already felt.
           </p>
           <p>
             Photography is the other way I pay attention. I carry a camera everywhere. I&apos;m interested
