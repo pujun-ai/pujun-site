@@ -1050,6 +1050,35 @@ footer {
   margin-top: 2px;
 }
 
+.renaissance-note {
+  break-inside: avoid;
+  margin-bottom: 3px;
+  background: var(--canvas);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 120px;
+}
+
+.renaissance-note-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--peacock);
+  margin-bottom: 10px;
+}
+
+.renaissance-note-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  color: var(--indigo);
+  line-height: 1.5;
+  font-style: italic;
+  margin: 0;
+}
+
 /* ─── DELHI ─────────────────────────────────────────────────────────────── */
 .delhi-section {
   background: var(--indigo);
