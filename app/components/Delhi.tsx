@@ -7,7 +7,7 @@ const spots = [
     name: 'NSP',
     full: 'Netaji Subhash Place',
     description:
-      'The best Punjabi food I know. Dal makhani, butter naan, and lassi that knocks you sideways. NSP feels like the real Delhi — loud, crowded, and completely unapologetic about it.',
+      'The best Punjabi food I know. Dal makhani, butter naan, and lassi that knocks you sideways. NSP feels like the real Delhi - loud, crowded, and completely unapologetic about it.',
     tag: 'Food',
   },
   {
@@ -28,7 +28,7 @@ const spots = [
     name: 'Deep Market',
     full: 'Lajpat Nagar',
     description:
-      'Chole bhature and pao bhaji from stalls that have been there longer than I\'ve been alive. This is street food done right — not dressed up, not explained, just served.',
+      'Chole bhature and pao bhaji from stalls that have been there longer than I\'ve been alive. This is street food done right - not dressed up, not explained, just served.',
     tag: 'Street Food',
   },
   {

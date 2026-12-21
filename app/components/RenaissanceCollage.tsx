@@ -95,7 +95,7 @@ export default function RenaissanceCollage() {
         Five centuries.<br /><em>One tradition.</em>
       </h2>
       <p className="renaissance-intro">
-        Painting, fresco, tempera, oil — 50 works from the artists who changed how we see the world.
+        Painting, fresco, tempera, oil - 50 works from the artists who changed how we see the world.
         From Giotto&apos;s Padua to Caravaggio&apos;s Rome.
       </p>
       <div className="renaissance-grid">
@@ -104,7 +104,7 @@ export default function RenaissanceCollage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={url(work.file)}
-              alt={`${work.title} — ${work.artist}`}
+              alt={`${work.title} - ${work.artist}`}
               loading="lazy"
               onError={(e) => {
                 const cell = e.currentTarget.parentElement as HTMLElement

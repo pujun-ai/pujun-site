@@ -1,10 +1,10 @@
 const items = [
-  { label: 'Listening',  value: 'Nina Jirachi & Marion — iPod Touch (remix)' },
-  { label: 'Coffee',     value: 'Wrecking Ball SF — single origin pour over' },
+  { label: 'Listening',  value: 'Nina Jirachi & Marion - iPod Touch (remix)' },
+  { label: 'Coffee',     value: 'Wrecking Ball SF - single origin pour over' },
   { label: 'Riding',     value: 'Marin Headlands loop on the Trek Domane' },
   { label: 'Pen',        value: 'TWSBI Eco T, Pilot Iroshizuku ink' },
   { label: 'Shooting',   value: 'Fujifilm X-T6 · Acros simulation' },
-  { label: 'Reading',    value: 'What I Talk About When I Talk About Running — Murakami' },
+  { label: 'Reading',    value: 'What I Talk About When I Talk About Running - Murakami' },
 ]
 
 import PeacockCorner from './PeacockCorner'
