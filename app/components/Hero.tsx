@@ -36,7 +36,7 @@ export default function Hero() {
       <div className="hero-stats-strip">
         <div className="hero-stat-col">
           <div className="hero-stat-label">Now listening</div>
-          <div className="hero-stat-value">Nina Jirachi &amp; Marion — iPod Touch (remix)</div>
+          <div className="hero-stat-value">Nina Jirachi &amp; Marion - iPod Touch (remix)</div>
         </div>
         <div className="hero-stat-col">
           <div className="hero-stat-label">Last visited</div>

@@ -17,22 +17,22 @@ export default function About() {
             Curious.<br /><em>Creative.</em><br />Wanderer.
           </h2>
           <p>
-            I grew up between India and San Francisco — two cities that couldn&apos;t be more different,
+            I grew up between India and San Francisco - two cities that couldn&apos;t be more different,
             and I love them both for exactly that reason. New Delhi taught me noise, color, and how
             to find beauty in chaos. San Francisco taught me to slow down and look up.
           </p>
           <p>
             Music is probably the thing I care most about. I&apos;ve been obsessed with Nina Jirachi and
-            Marion lately — there&apos;s a softness in their sound that feels honest in a way a lot of music
+            Marion lately - there&apos;s a softness in their sound that feels honest in a way a lot of music
             doesn&apos;t. I listen on repeat until the songs lose meaning, and then somehow they come back.
           </p>
           <p>
             Cycling is how I think. The Golden Gate loop, the Marin Headlands, any road that gets
-            long and quiet — that&apos;s where I work things out. I&apos;m not fast. I&apos;m just out there.
+            long and quiet - that&apos;s where I work things out. I&apos;m not fast. I&apos;m just out there.
           </p>
           <p>
-            I spent a summer at Oxford on the Georgia Tech program, studying art history —
-            painting, sculpture, and architecture from the 17th century through the present — and
+            I spent a summer at Oxford on the Georgia Tech program, studying art history -
+            painting, sculpture, and architecture from the 17th century through the present - and
             music history from Bach and Handel all the way through Brahms and Debussy. Walking
             through buildings that were already old when Shakespeare was alive changed how I see
             cities. I started noticing the angle of a doorframe, the way stone absorbs light
@@ -41,11 +41,11 @@ export default function About() {
           </p>
           <p>
             Photography is the other way I pay attention. I carry a camera everywhere. I&apos;m interested
-            in the everyday — the light at the end of an alley, a stranger&apos;s expression, the way a
+            in the everyday - the light at the end of an alley, a stranger&apos;s expression, the way a
             city smells before it rains. The best photos I&apos;ve taken were accidents.
           </p>
           <p>
-            I also play a lot of video games. Not competitively — just for the worlds. Some of my
+            I also play a lot of video games. Not competitively - just for the worlds. Some of my
             favorite storytelling I&apos;ve ever encountered has been in games. It&apos;s a medium that gets
             underestimated by people who haven&apos;t really spent time with it.
           </p>
