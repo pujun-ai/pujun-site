@@ -1104,8 +1104,9 @@ footer {
 }
 
 .delhi-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 24px;
 }
 
@@ -1113,13 +1114,51 @@ footer {
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid var(--amber-border);
   border-radius: 2px;
-  padding: 28px 32px;
+  overflow: hidden;
   transition: background 0.2s, border-color 0.2s;
+  flex: 0 0 calc(25% - 18px);
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 1100px) {
+  .delhi-card { flex: 0 0 calc(50% - 12px); }
+}
+
+@media (max-width: 600px) {
+  .delhi-card { flex: 0 0 100%; }
 }
 
 .delhi-card:hover {
   background: rgba(255, 255, 255, 0.07);
   border-color: var(--amber-dim);
+}
+
+.delhi-card-photo {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.03);
+}
+
+.delhi-card-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: 0;
+  transition: opacity 0.5s ease, transform 0.4s ease;
+  filter: saturate(0.85);
+}
+
+.delhi-card:hover .delhi-card-photo img {
+  transform: scale(1.04);
+  filter: saturate(1.05);
+}
+
+.delhi-card-body {
+  padding: 20px 24px 24px;
 }
 
 .delhi-card-tag {
@@ -1159,6 +1198,125 @@ footer {
 .delhi-section .peacock-corner { color: var(--amber-light); }
 
 .delhi-section .feather-bg { opacity: 0.06; }
+
+/* ─── MUSIC ──────────────────────────────────────────────────────────────── */
+.music-section {
+  background: var(--indigo);
+  overflow: hidden;
+}
+
+.music-section .section-label { color: var(--amber-light); }
+.music-section .section-label::after { background: var(--amber-border); }
+
+.music-title {
+  color: var(--canvas);
+  margin-bottom: 16px;
+}
+
+.music-intro {
+  color: rgba(235, 227, 213, 0.55);
+  font-size: 16px;
+  max-width: 520px;
+  line-height: 1.65;
+  margin-bottom: 48px;
+}
+
+.music-grid {
+  columns: 160px;
+  column-gap: 3px;
+}
+
+.music-cell {
+  break-inside: avoid;
+  margin-bottom: 3px;
+  position: relative;
+  overflow: hidden;
+  display: block;
+}
+
+.music-cell img {
+  width: 100%;
+  height: auto;
+  display: block;
+  vertical-align: top;
+  opacity: 0;
+  transition: opacity 0.55s ease, transform 0.4s ease, filter 0.3s ease;
+  filter: saturate(0.85);
+}
+
+.music-cell:hover img {
+  transform: scale(1.05);
+  filter: saturate(1.1);
+}
+
+.music-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(28, 8, 18, 0.95) 0%, rgba(28, 8, 18, 0.3) 55%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 10px 12px;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.music-cell:hover .music-overlay {
+  opacity: 1;
+}
+
+.music-overlay-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px;
+  color: var(--canvas);
+  line-height: 1.25;
+  font-weight: 400;
+}
+
+.music-overlay-artist {
+  font-family: 'DM Mono', monospace;
+  font-size: 8.5px;
+  color: var(--amber-light);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 4px;
+}
+
+.music-overlay-year {
+  font-family: 'DM Mono', monospace;
+  font-size: 8.5px;
+  color: rgba(235, 227, 213, 0.38);
+  margin-top: 2px;
+}
+
+.music-note {
+  break-inside: avoid;
+  margin-bottom: 3px;
+  background: var(--canvas);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 120px;
+}
+
+.music-note-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--peacock);
+  margin-bottom: 10px;
+}
+
+.music-note-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  color: var(--indigo);
+  line-height: 1.5;
+  font-style: italic;
+  margin: 0;
+}
 
 /* ─── HINDI LABEL ACCENT ────────────────────────────────────────────────── */
 .section-label-jp {

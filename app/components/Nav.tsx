@@ -16,6 +16,8 @@ export default function Nav() {
       <a href="#" className="nav-logo">Pujun B.</a>
       <ul className="nav-links">
         <li><a href="#about">About</a></li>
+        <li><a href="#renaissance">Art</a></li>
+        <li><a href="#music">Music</a></li>
         <li><a href="#delhi">Delhi</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
