@@ -13,9 +13,6 @@ export default function Hero() {
           I love traveling to beautiful cities and taking the long way home. This website is a
           reflection of who I am and what I love to do.
         </p>
-        <div className="hero-ctas">
-          <a href="#about" className="btn-primary">Read more ↓</a>
-        </div>
         <PeacockAccent mirror />
         <PeacockAccent className="pa-hero-tl" />
       </div>
