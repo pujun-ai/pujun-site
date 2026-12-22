@@ -982,112 +982,123 @@ footer {
   margin-bottom: 48px;
 }
 
-/* Strip carousel layout */
-.renaissance-strips {
+/* Vertical scrolling column grid */
+.rcol-grid {
   display: flex;
-  flex-direction: column;
   gap: 4px;
+  height: 88vh;
+  overflow: hidden;
 }
 
-.renaissance-strip {
+.rcol-column {
+  flex: 1;
   overflow: hidden;
-  width: 100%;
+  min-width: 0;
   position: relative;
 }
 
-@keyframes scrollLeft {
-  from { transform: translateX(0); }
-  to   { transform: translateX(-50%); }
+@keyframes rcolUp {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-50%); }
 }
 
-@keyframes scrollRight {
-  from { transform: translateX(-50%); }
-  to   { transform: translateX(0); }
+@keyframes rcolDown {
+  from { transform: translateY(-50%); }
+  to   { transform: translateY(0); }
 }
 
-.renaissance-track {
+.rcol-track {
   display: flex;
-  flex-direction: row;
-  width: max-content;
-  will-change: transform;
+  flex-direction: column;
   gap: 4px;
+  will-change: transform;
 }
 
-.track-left  { animation: scrollLeft  linear infinite; }
-.track-right { animation: scrollRight linear infinite; }
+.rcol-up   { animation: rcolUp   linear infinite; }
+.rcol-down { animation: rcolDown linear infinite; }
 
-.renaissance-strip:hover .renaissance-track {
+.rcol-column:hover .rcol-track {
   animation-play-state: paused;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .renaissance-track { animation: none !important; }
+  .rcol-track { animation: none !important; }
 }
 
-.renaissance-strip-item {
+.rcol-item {
   position: relative;
-  flex-shrink: 0;
   overflow: hidden;
-  height: 220px;
-}
-
-@media (max-width: 600px) {
-  .renaissance-strip-item { height: 160px; }
-}
-
-.renaissance-strip-item img {
-  height: 100%;
-  width: auto;
+  flex-shrink: 0;
   display: block;
-  object-fit: cover;
-  filter: saturate(0.88);
-  transition: filter 0.3s;
 }
 
-.renaissance-strip-item:hover img {
+.rcol-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: saturate(0.85);
+  transition: filter 0.35s ease;
+}
+
+.rcol-column:hover .rcol-item:hover img {
   filter: saturate(1.1);
 }
 
-.renaissance-strip-caption {
+.rcol-overlay {
   position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  padding: 24px 12px 10px;
-  background: linear-gradient(to top, rgba(28, 8, 18, 0.9) 0%, transparent 100%);
-  opacity: 0;
-  transition: opacity 0.22s;
+  inset: 0;
+  background: linear-gradient(to top, rgba(28, 8, 18, 0.9) 0%, rgba(28, 8, 18, 0.2) 55%, transparent 100%);
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  justify-content: flex-end;
+  padding: 10px 10px;
+  opacity: 0;
+  transition: opacity 0.22s;
 }
 
-.renaissance-strip-item:hover .renaissance-strip-caption {
+.rcol-item:hover .rcol-overlay {
   opacity: 1;
 }
 
-.strip-caption-title {
+.rcol-title {
   font-family: 'Cormorant Garamond', serif;
   font-size: 12px;
   color: var(--canvas);
   line-height: 1.25;
+  display: block;
 }
 
-.strip-caption-artist {
+.rcol-artist {
   font-family: 'DM Mono', monospace;
   font-size: 8px;
   color: var(--amber-light);
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
+  display: block;
+  margin-top: 3px;
+}
+
+@media (max-width: 600px) {
+  .rcol-grid { height: 70vh; }
+  .rcol-column:nth-child(4),
+  .rcol-column:nth-child(5) { display: none; }
+}
+
+/* Notes below the grid */
+.rcol-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 4px;
+  margin-top: 4px;
 }
 
 .renaissance-note {
   background: var(--canvas);
-  padding: 32px 40px;
+  padding: 32px 36px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  min-height: 100px;
+  min-height: 120px;
 }
 
 @media (max-width: 600px) {
@@ -1105,16 +1116,15 @@ footer {
 
 .renaissance-note-text {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 20px;
+  font-size: 18px;
   color: var(--indigo);
-  line-height: 1.5;
+  line-height: 1.55;
   font-style: italic;
   margin: 0;
-  max-width: 640px;
 }
 
 @media (max-width: 600px) {
-  .renaissance-note-text { font-size: 17px; }
+  .renaissance-note-text { font-size: 16px; }
 }
 
 /* ─── DELHI ─────────────────────────────────────────────────────────────── */
