@@ -982,127 +982,84 @@ footer {
   margin-bottom: 48px;
 }
 
-/* Vertical scrolling column grid */
-.rcol-grid {
-  display: flex;
-  gap: 4px;
-  height: 88vh;
-  overflow: hidden;
+/* Masonry grid */
+.renaissance-grid {
+  columns: 150px;
+  column-gap: 3px;
 }
 
-.rcol-column {
-  flex: 1;
-  overflow: hidden;
-  min-width: 0;
-  position: relative;
-}
-
-@keyframes rcolUp {
-  from { transform: translateY(0); }
-  to   { transform: translateY(-50%); }
-}
-
-@keyframes rcolDown {
-  from { transform: translateY(-50%); }
-  to   { transform: translateY(0); }
-}
-
-.rcol-track {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  will-change: transform;
-}
-
-.rcol-up   { animation: rcolUp   linear infinite; }
-.rcol-down { animation: rcolDown linear infinite; }
-
-.rcol-column:hover .rcol-track {
-  animation-play-state: paused;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .rcol-track { animation: none !important; }
-}
-
-.rcol-item {
+.renaissance-cell {
+  break-inside: avoid;
+  margin-bottom: 3px;
   position: relative;
   overflow: hidden;
-  flex-shrink: 0;
   display: block;
 }
 
-.rcol-item img {
+.renaissance-cell img {
   width: 100%;
   height: auto;
   display: block;
-  filter: saturate(0.85);
-  transition: filter 0.35s ease;
+  vertical-align: top;
+  opacity: 0;
+  transition: opacity 0.55s ease, transform 0.45s ease, filter 0.35s ease;
+  filter: saturate(0.88);
 }
 
-.rcol-column:hover .rcol-item:hover img {
+.renaissance-cell:hover img {
+  transform: scale(1.05);
   filter: saturate(1.1);
 }
 
-.rcol-overlay {
+.renaissance-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(28, 8, 18, 0.9) 0%, rgba(28, 8, 18, 0.2) 55%, transparent 100%);
+  background: linear-gradient(to top, rgba(28, 8, 18, 0.92) 0%, rgba(28, 8, 18, 0.35) 55%, transparent 100%);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding: 10px 10px;
+  padding: 10px 12px;
   opacity: 0;
-  transition: opacity 0.22s;
+  transition: opacity 0.25s;
 }
 
-.rcol-item:hover .rcol-overlay {
+.renaissance-cell:hover .renaissance-overlay {
   opacity: 1;
 }
 
-.rcol-title {
+.renaissance-overlay-title {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 12px;
+  font-size: 13px;
   color: var(--canvas);
   line-height: 1.25;
-  display: block;
+  font-weight: 400;
 }
 
-.rcol-artist {
+.renaissance-overlay-artist {
   font-family: 'DM Mono', monospace;
-  font-size: 8px;
+  font-size: 8.5px;
   color: var(--amber-light);
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  display: block;
-  margin-top: 3px;
-}
-
-@media (max-width: 600px) {
-  .rcol-grid { height: 70vh; }
-  .rcol-column:nth-child(4),
-  .rcol-column:nth-child(5) { display: none; }
-}
-
-/* Notes below the grid */
-.rcol-notes {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 4px;
+  letter-spacing: 0.1em;
   margin-top: 4px;
 }
 
+.renaissance-overlay-year {
+  font-family: 'DM Mono', monospace;
+  font-size: 8.5px;
+  color: rgba(235, 227, 213, 0.38);
+  margin-top: 2px;
+}
+
 .renaissance-note {
+  break-inside: avoid;
+  margin-bottom: 3px;
   background: var(--canvas);
-  padding: 32px 36px;
+  padding: 24px 20px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   min-height: 120px;
-}
-
-@media (max-width: 600px) {
-  .renaissance-note { padding: 24px 20px; }
 }
 
 .renaissance-note-label {
@@ -1116,15 +1073,11 @@ footer {
 
 .renaissance-note-text {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 18px;
+  font-size: 17px;
   color: var(--indigo);
-  line-height: 1.55;
+  line-height: 1.5;
   font-style: italic;
   margin: 0;
-}
-
-@media (max-width: 600px) {
-  .renaissance-note-text { font-size: 16px; }
 }
 
 /* ─── DELHI ─────────────────────────────────────────────────────────────── */
