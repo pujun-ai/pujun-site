@@ -19,28 +19,25 @@ function n(text: string, label?: string): Note {
 const items: Item[] = [
   n("some playlists take years to get right. some songs you just know in the first 30 seconds."),
 
-  a('Prescription', 'Nina Jirachi', '2019', 'Nina_Jirachi_-_Prescription.jpg'),
-  a('Icy', 'Nina Jirachi', '2020', 'Nina_Jirachi_-_Icy.jpg'),
-
   n("ipod touch came on during a flight and I replayed it four times without noticing. that's the whole review.", 'nina jirachi'),
 
-  a('Good Faith', 'Madeon', '2019', 'Madeon_-_Good_Faith.png'),
-  a('Adventure', 'Madeon', '2015', 'Madeon_-_Adventure.png'),
-  a('Pop Culture', 'Madeon', '2012', 'Pop_Culture_(Madeon_song).png'),
+  a('Good Faith', 'Madeon', '2019', 'Madeon_Good_Faith.jpg'),
+  a('Adventure', 'Madeon', '2015', 'Madeon_Adventure_album_cover.jpg'),
+  a('Pop Culture', 'Madeon', '2012', 'Pop_Culture_Madeon.jpg'),
 
   n("he was 17 when he made pop culture. seventeen. stitched together 39 samples in a live set that went viral and basically invented the genre he makes now.", 'madeon, pop culture 2012'),
 
   a('Thriller', 'Michael Jackson', '1982', 'Michael_Jackson_-_Thriller.png'),
-  a('Bad', 'Michael Jackson', '1987', 'Bad_(album).png'),
-  a('Off the Wall', 'Michael Jackson', '1979', 'Off_the_Wall.jpg'),
-  a('Dangerous', 'Michael Jackson', '1991', 'Michael_Jackson_-_Dangerous.png'),
-  a('HIStory', 'Michael Jackson', '1995', 'Michael_Jackson_-_HIStory_-_Past,_Present_and_Future_-_Book_I.png'),
+  a('Bad', 'Michael Jackson', '1987', 'Michael_Jackson_-_Bad.png'),
+  a('Off the Wall', 'Michael Jackson', '1979', 'Off_the_Wall_(album).jpg'),
+  a('Dangerous', 'Michael Jackson', '1991', 'Dangerous_(album).jpg'),
+  a('HIStory', 'Michael Jackson', '1995', 'HIStory_album.jpg'),
 
   n("thriller is the best album ever made. this is not a hot take. the sequencing, the production, the fact that it has both billie jean and beat it and human nature on the same record. nothing has matched it.", 'thriller, 1982'),
 
   a('Millennium', 'Backstreet Boys', '1999', 'Backstreet_Boys_-_Millennium.jpg'),
-  a('Black & Blue', 'Backstreet Boys', '2000', 'Backstreet_Boys_-_Black_&_Blue.jpg'),
-  a('Backstreet Boys', 'Backstreet Boys', '1996', 'Backstreet_Boys_(album).jpg'),
+  a('Black & Blue', 'Backstreet Boys', '2000', 'Black_%26_Blue_Backstreet_Boys.jpg'),
+  a('Backstreet Boys', 'Backstreet Boys', '1996', 'Backstreet_Boys_album.jpg'),
   a('Never Gone', 'Backstreet Boys', '2005', 'Backstreet_Boys_-_Never_Gone.jpg'),
 
   n("i want it that way is in some hall of fame for songs that make no logical sense but hit every time. the bridge is perfect. every time.", 'millennium, 1999'),
@@ -48,17 +45,19 @@ const items: Item[] = [
   a('Dil Se', 'AR Rahman', '1998', 'Dil_Se_(soundtrack).jpg'),
   a('Lagaan', 'AR Rahman', '2001', 'Lagaan_soundtrack.jpg'),
   a('Rang De Basanti', 'AR Rahman', '2006', 'Rang_De_Basanti_soundtrack.jpg'),
-  a('Kabhi Khushi Kabhie Gham', 'Various', '2001', 'Kabhi_Khushi_Kabhie_Gham_soundtrack.jpg'),
-  a('Tamasha', 'AR Rahman', '2015', 'Tamasha_(soundtrack).jpg'),
-  a('Rockstar', 'AR Rahman', '2011', 'Rockstar_(2011_film_soundtrack).jpg'),
-  a('Slumdog Millionaire', 'AR Rahman', '2008', 'Slumdog_Millionaire_soundtrack.jpg'),
-  a('Dilwale Dulhania Le Jayenge', 'Various', '1995', 'Dilwale_Dulhania_Le_Jayenge_(soundtrack).jpg'),
+  a('Kabhi Khushi Kabhie Gham', 'Various', '2001', 'Kabhi_Khushi_Kabhie_Gham_(soundtrack).jpg'),
+  a('Tamasha', 'AR Rahman', '2015', 'Tamasha_2015_film_soundtrack.jpg'),
+  a('Rockstar', 'AR Rahman', '2011', 'Rockstar_2011_soundtrack.jpg'),
+  a('Slumdog Millionaire', 'AR Rahman', '2008', 'Slumdog_Millionaire_(soundtrack).jpg'),
+  a('Dilwale Dulhania Le Jayenge', 'Various', '1995', 'DDLJ_album_cover.jpg'),
 
   n("bollywood soundtracks are the only music that actually sounds like delhi. rahman figured out how to make an entire city into a chord progression. dil se is the proof.", 'ar rahman'),
 
   a('Random Access Memories', 'Daft Punk', '2013', 'Random_Access_Memories.png'),
   a('Discovery', 'Daft Punk', '2001', 'Daft_Punk_-_Discovery.png'),
+  a('Homework', 'Daft Punk', '1997', 'Daft_Punk_-_Homework.png'),
   a('Starboy', 'The Weeknd', '2016', 'The_Weeknd_-_Starboy.png'),
+  a('After Hours', 'The Weeknd', '2020', 'The_Weeknd_-_After_Hours.png'),
 
   n("get lucky came out when I was in school and I still think about how that bassline just works every single time. some things are just engineered correctly.", 'daft punk'),
 ]

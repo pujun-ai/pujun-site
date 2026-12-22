@@ -1,6 +1,7 @@
 import PeacockCorner from './PeacockCorner'
 import PeacockAccent from './PeacockAccent'
 import FeatherBg from './FeatherBg'
+import AboutPhotos from './AboutPhotos'
 
 export default function About() {
   return (
@@ -54,6 +55,7 @@ export default function About() {
           </p>
         </div>
         <div className="about-facts">
+          <AboutPhotos />
           <div className="fact-row">
             <span className="fact-label">Based in</span>
             <span className="fact-value">San Francisco, CA</span>
