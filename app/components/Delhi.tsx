@@ -1,3 +1,5 @@
+'use client'
+
 import PeacockCorner from './PeacockCorner'
 import PeacockAccent from './PeacockAccent'
 import FeatherBg from './FeatherBg'
