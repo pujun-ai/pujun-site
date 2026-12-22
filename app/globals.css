@@ -982,83 +982,116 @@ footer {
   margin-bottom: 48px;
 }
 
-.renaissance-grid {
-  columns: 150px;
-  column-gap: 3px;
+/* Strip carousel layout */
+.renaissance-strips {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
-.renaissance-cell {
-  break-inside: avoid;
-  margin-bottom: 3px;
-  position: relative;
+.renaissance-strip {
   overflow: hidden;
-  display: block;
-  cursor: default;
-}
-
-.renaissance-cell img {
   width: 100%;
-  height: auto;
-  display: block;
-  vertical-align: top;
-  transition: transform 0.45s ease;
-  filter: saturate(0.9);
+  position: relative;
 }
 
-.renaissance-cell:hover img {
-  transform: scale(1.06);
+@keyframes scrollLeft {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes scrollRight {
+  from { transform: translateX(-50%); }
+  to   { transform: translateX(0); }
+}
+
+.renaissance-track {
+  display: flex;
+  flex-direction: row;
+  width: max-content;
+  will-change: transform;
+  gap: 4px;
+}
+
+.track-left  { animation: scrollLeft  linear infinite; }
+.track-right { animation: scrollRight linear infinite; }
+
+.renaissance-strip:hover .renaissance-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .renaissance-track { animation: none !important; }
+}
+
+.renaissance-strip-item {
+  position: relative;
+  flex-shrink: 0;
+  overflow: hidden;
+  height: 220px;
+}
+
+@media (max-width: 600px) {
+  .renaissance-strip-item { height: 160px; }
+}
+
+.renaissance-strip-item img {
+  height: 100%;
+  width: auto;
+  display: block;
+  object-fit: cover;
+  filter: saturate(0.88);
+  transition: filter 0.3s;
+}
+
+.renaissance-strip-item:hover img {
   filter: saturate(1.1);
 }
 
-.renaissance-overlay {
+.renaissance-strip-caption {
   position: absolute;
-  inset: 0;
-  background: linear-gradient(to top, rgba(28, 8, 18, 0.95) 0%, rgba(28, 8, 18, 0.4) 60%, transparent 100%);
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 24px 12px 10px;
+  background: linear-gradient(to top, rgba(28, 8, 18, 0.9) 0%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.22s;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
-  padding: 10px 12px;
-  opacity: 0;
-  transition: opacity 0.25s;
+  gap: 2px;
 }
 
-.renaissance-cell:hover .renaissance-overlay {
+.renaissance-strip-item:hover .renaissance-strip-caption {
   opacity: 1;
 }
 
-.renaissance-overlay-title {
+.strip-caption-title {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 13px;
+  font-size: 12px;
   color: var(--canvas);
   line-height: 1.25;
-  font-weight: 400;
 }
 
-.renaissance-overlay-artist {
+.strip-caption-artist {
   font-family: 'DM Mono', monospace;
-  font-size: 8.5px;
+  font-size: 8px;
   color: var(--amber-light);
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  margin-top: 4px;
-}
-
-.renaissance-overlay-year {
-  font-family: 'DM Mono', monospace;
-  font-size: 8.5px;
-  color: rgba(235, 227, 213, 0.38);
-  margin-top: 2px;
 }
 
 .renaissance-note {
-  break-inside: avoid;
-  margin-bottom: 3px;
   background: var(--canvas);
-  padding: 20px;
+  padding: 32px 40px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  min-height: 120px;
+  min-height: 100px;
+}
+
+@media (max-width: 600px) {
+  .renaissance-note { padding: 24px 20px; }
 }
 
 .renaissance-note-label {
@@ -1072,11 +1105,16 @@ footer {
 
 .renaissance-note-text {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 17px;
+  font-size: 20px;
   color: var(--indigo);
   line-height: 1.5;
   font-style: italic;
   margin: 0;
+  max-width: 640px;
+}
+
+@media (max-width: 600px) {
+  .renaissance-note-text { font-size: 17px; }
 }
 
 /* ─── DELHI ─────────────────────────────────────────────────────────────── */
