@@ -222,7 +222,7 @@ export default function RenaissanceCollage() {
               <img
                 src={img(item.file)}
                 alt={`${item.title} by ${item.artist}`}
-                loading="lazy"
+                loading="eager"
                 onLoad={(e) => {
                   const img = e.currentTarget as HTMLImageElement
                   img.style.opacity = '1'
