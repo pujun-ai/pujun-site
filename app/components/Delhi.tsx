@@ -76,6 +76,11 @@ export default function Delhi() {
                 src={spot.photo}
                 alt={spot.name}
                 loading="lazy"
+                ref={(el) => {
+                  if (!el || !el.complete) return
+                  if (el.naturalHeight > 0) el.style.opacity = '1'
+                  else { const p = el.parentElement as HTMLElement; if (p) p.style.display = 'none' }
+                }}
                 onLoad={(e) => { (e.currentTarget as HTMLImageElement).style.opacity = '1' }}
                 onError={(e) => {
                   const el = e.currentTarget.parentElement as HTMLElement

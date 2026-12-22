@@ -121,6 +121,11 @@ export default function Music() {
                 src={item.src}
                 alt={`${item.title} by ${item.artist}`}
                 loading="lazy"
+                ref={(el) => {
+                  if (!el || !el.complete) return
+                  if (el.naturalHeight > 0) { el.style.opacity = '1'; el.parentElement?.classList.add('loaded') }
+                  else { const p = el.parentElement as HTMLElement; if (p) p.style.display = 'none' }
+                }}
                 onLoad={(e) => {
                   const img = e.currentTarget as HTMLImageElement
                   img.style.opacity = '1'
