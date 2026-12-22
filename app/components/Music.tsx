@@ -25,7 +25,12 @@ const T = 'https://upload.wikimedia.org/wikipedia'
 const items: Item[] = [
   n("some playlists take years to get right. some songs you just know in the first 30 seconds."),
 
-  n("ipod touch came on during a flight and I replayed it four times without noticing. that's the whole review.", 'nina jirachi'),
+  a('Prescription', 'ninajirachi', '2019',
+    `${T}/en/thumb/3/35/Ninajirachi_-_Prescription.png/400px-Ninajirachi_-_Prescription.png`),
+  a('Icy', 'ninajirachi', '2020',
+    `${T}/en/thumb/0/09/Ninajirachi_-_Icy.png/400px-Ninajirachi_-_Icy.png`),
+
+  n("ipod touch came on during a flight and I replayed it four times without noticing. that's the whole review.", 'ninajirachi'),
 
   a('Good Faith', 'Madeon', '2019',
     `${T}/en/thumb/5/5f/Madeon_-_Good_Faith.png/400px-Madeon_-_Good_Faith.png`),
