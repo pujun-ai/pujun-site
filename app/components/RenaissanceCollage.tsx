@@ -224,7 +224,9 @@ export default function RenaissanceCollage() {
                 alt={`${item.title} by ${item.artist}`}
                 loading="lazy"
                 onLoad={(e) => {
-                  (e.currentTarget as HTMLImageElement).style.opacity = '1'
+                  const img = e.currentTarget as HTMLImageElement
+                  img.style.opacity = '1'
+                  img.parentElement?.classList.add('loaded')
                 }}
                 onError={(e) => {
                   const el = e.currentTarget.parentElement as HTMLElement

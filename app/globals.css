@@ -988,22 +988,43 @@ footer {
   column-gap: 3px;
 }
 
+@keyframes cell-shimmer {
+  0%   { background-position: -300% 0; }
+  100% { background-position:  300% 0; }
+}
+
 .renaissance-cell {
   break-inside: avoid;
   margin-bottom: 3px;
   position: relative;
   overflow: hidden;
   display: block;
+  aspect-ratio: 3 / 4;
+  background: linear-gradient(
+    90deg,
+    rgba(28, 8, 18, 0.9) 25%,
+    rgba(196, 145, 26, 0.18) 50%,
+    rgba(28, 8, 18, 0.9) 75%
+  );
+  background-size: 200% 100%;
+  animation: cell-shimmer 1.6s ease-in-out infinite;
 }
 
 .renaissance-cell img {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
   display: block;
-  vertical-align: top;
   opacity: 0;
-  transition: opacity 0.55s ease, transform 0.45s ease, filter 0.35s ease;
+  transition: opacity 0.65s ease, transform 0.45s ease, filter 0.35s ease;
   filter: saturate(0.88);
+}
+
+.renaissance-cell.loaded {
+  animation: none;
+  background: none;
 }
 
 .renaissance-cell:hover img {
@@ -1232,16 +1253,32 @@ footer {
   position: relative;
   overflow: hidden;
   display: block;
+  aspect-ratio: 1 / 1;
+  background: linear-gradient(
+    90deg,
+    rgba(28, 8, 18, 0.9) 25%,
+    rgba(196, 145, 26, 0.18) 50%,
+    rgba(28, 8, 18, 0.9) 75%
+  );
+  background-size: 200% 100%;
+  animation: cell-shimmer 1.6s ease-in-out infinite;
 }
 
 .music-cell img {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
   display: block;
-  vertical-align: top;
   opacity: 0;
-  transition: opacity 0.55s ease, transform 0.4s ease, filter 0.3s ease;
+  transition: opacity 0.65s ease, transform 0.4s ease, filter 0.3s ease;
   filter: saturate(0.85);
+}
+
+.music-cell.loaded {
+  animation: none;
+  background: none;
 }
 
 .music-cell:hover img {
