@@ -1,11 +1,9 @@
 'use client'
 
-// Wikipedia CDN thumbnail URLs — hash-computed from actual Wikipedia file names.
-// These serve real album art hosted on Wikipedia (fair use) rather than Wikimedia Commons.
-function wt(file: string, ns: 'en' | 'commons' = 'en', w = 400): string {
-  const enc = file // already correctly named
-  // Hash is pre-computed below; we build the URL directly.
-  return `https://upload.wikimedia.org/wikipedia/${ns}/thumb/${enc}/${w}px-${file.split('/').pop()}`
+// Route album art through Next.js image optimization so Vercel's servers fetch
+// from Wikipedia CDN — the browser only ever requests /_next/image (same origin).
+function nxt(src: string): string {
+  return `/_next/image?url=${encodeURIComponent(src)}&w=384&q=85`
 }
 
 type Album = { type: 'album'; title: string; artist: string; year: string; src: string }
@@ -19,18 +17,17 @@ function n(text: string, label?: string): Note {
   return { type: 'note', text, label }
 }
 
-// All src values are direct Wikipedia CDN thumbnail URLs — computed from
-// md5(filename)[0] / md5(filename)[:2] / filename / {w}px-filename
+// Wikipedia CDN thumbnail URLs — hash = md5(filename)[0]/md5(filename)[:2]
 const T = 'https://upload.wikimedia.org/wikipedia'
 const items: Item[] = [
   n("some playlists take years to get right. some songs you just know in the first 30 seconds."),
 
-  a('Prescription', 'Nina Jirachi', '2019',
-    `${T}/en/thumb/a/a1/Nina_Jirachi_-_Prescription.png/400px-Nina_Jirachi_-_Prescription.png`),
-  a('Icy', 'Nina Jirachi', '2020',
-    `${T}/en/thumb/4/4e/Prescription_(Nina_Jirachi_EP).jpg/400px-Prescription_(Nina_Jirachi_EP).jpg`),
+  a('Prescription', 'ninajirachi', '2019',
+    `${T}/en/thumb/3/35/Ninajirachi_-_Prescription.png/400px-Ninajirachi_-_Prescription.png`),
+  a('Icy', 'ninajirachi', '2020',
+    `${T}/en/thumb/0/09/Ninajirachi_-_Icy.png/400px-Ninajirachi_-_Icy.png`),
 
-  n("ipod touch came on during a flight and I replayed it four times without noticing. that's the whole review.", 'nina jirachi'),
+  n("ipod touch came on during a flight and I replayed it four times without noticing. that's the whole review.", 'ninajirachi'),
 
   a('Good Faith', 'Madeon', '2019',
     `${T}/en/thumb/5/5f/Madeon_-_Good_Faith.png/400px-Madeon_-_Good_Faith.png`),
@@ -55,7 +52,7 @@ const items: Item[] = [
   a('Millennium', 'Backstreet Boys', '1999',
     `${T}/en/thumb/4/4a/Backstreet_Boys_-_Millennium.jpg/400px-Backstreet_Boys_-_Millennium.jpg`),
   a('Black & Blue', 'Backstreet Boys', '2000',
-    `${T}/en/thumb/c/c7/Black_%26_Blue_(Backstreet_Boys_album).jpg/400px-Black_%26_Blue_(Backstreet_Boys_album).jpg`),
+    `${T}/en/thumb/b/bb/Black_%26_Blue_(Backstreet_Boys_album).jpg/400px-Black_%26_Blue_(Backstreet_Boys_album).jpg`),
   a('Backstreet Boys', 'Backstreet Boys', '1996',
     `${T}/en/thumb/f/f2/Backstreet_Boys_(album).jpg/400px-Backstreet_Boys_(album).jpg`),
   a('Never Gone', 'Backstreet Boys', '2005',
@@ -118,7 +115,7 @@ export default function Music() {
             <div key={i} className="music-cell">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={item.src}
+                src={nxt(item.src)}
                 alt={`${item.title} by ${item.artist}`}
                 loading="lazy"
                 ref={(el) => {
