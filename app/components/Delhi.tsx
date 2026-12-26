@@ -24,23 +24,23 @@ const spots = [
     description:
       'Everything you didn\'t know you needed. Electronics, clothes, random imports, and vendors who have heard every bargaining tactic and are still ready to go. It\'s a sport.',
     tag: 'Shopping',
-    photo: wimg('Palika_Bazar.jpg'),
+    photo: wimg('Palika_Bazaar,_2008_(1).JPG'),
   },
   {
     name: 'Connaught Place',
-    full: 'The Heart of Old Delhi',
+    full: 'The Heart of New Delhi',
     description:
       'Coffee at a little café near the outer ring, watching the city spin around me. Connaught Place has that rare quality of feeling grand and intimate at the same time.',
     tag: 'Coffee',
-    photo: wimg('Connaught_Place,_New_Delhi.jpg'),
+    photo: wimg('Connaught_Place,_B_Block_at_night,_Delhi.jpg'),
   },
   {
     name: 'Deep Market',
-    full: 'Lajpat Nagar',
+    full: 'Ashok Vihar Phase I',
     description:
       'Chole bhature and pao bhaji from stalls that have been there longer than I\'ve been alive. This is street food done right - not dressed up, not explained, just served.',
     tag: 'Street Food',
-    photo: wimg('Lajpat_Nagar_market,_New_Delhi.jpg'),
+    photo: wimg('Palika_Bazaar,_2008_(3).JPG'),
   },
   {
     name: 'South Delhi Malls',
